@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-dotenv
+supabase
+gotrue
+httpx
+requests
+langgraph
+qdrant-client
+sentence-transformers
+upstash-redis
+reportlab
+pydantic[email]

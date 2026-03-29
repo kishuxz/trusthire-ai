@@ -1,0 +1,55 @@
+# ---- OS / editor ----
+.DS_Store
+.vscode/
+.idea/
+
+# ---- Secrets / env ----
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+**/.env.local
+**/.env.development.local
+**/.env.test.local
+**/.env.production.local
+
+# ---- Git internals (prevent accidental nested repos) ----
+**/.git/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+**/.venv/
+**/venv/
+
+# ---- Node / Next.js ----
+node_modules/
+**/node_modules/
+.next/
+**/.next/
+out/
+**/out/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# ---- Runtime / logs ----
+*.log
+
+# ---- Generated artifacts ----
+*.pdf
+recruiter_brief.pdf
+candidate_brief.pdf
+ml_brief.pdf
+
+# ---- Local data / checkpoints ----
+.data_tmp/
+outputs/

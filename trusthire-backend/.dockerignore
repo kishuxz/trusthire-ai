@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+.git
+.gitignore
+*.md
+recruiter_brief.pdf
+candidate_brief.pdf
+test_all.py
+add_team_members.py
+resync_user.py
